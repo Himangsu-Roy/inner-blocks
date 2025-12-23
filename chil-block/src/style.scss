@@ -1,0 +1,29 @@
+$primaryColor: #4527a4;
+
+.wp-block-b-blocks-blockname {
+	box-sizing: border-box;
+
+	* {
+		box-sizing: border-box;
+	}
+
+	.bBlocksBlockName {
+		display: inline-block;
+	}
+
+	.icon {
+		font-style: inherit;
+	}
+
+	img {
+		width: 100%;
+		max-width: 100%;
+	}
+}
+
+.childBlock{
+	background:lightgray;
+	padding:10px;
+	margin-bottom:10px;
+	margin-top:10px;
+}
